@@ -1,0 +1,222 @@
+/* ===== ASOSIY WRAPPER ===== */
+.lf-wrapper {
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  margin-bottom: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ===== ASOSIY QATOR ===== */
+.lf-main-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ===== QIDIRUV ===== */
+.lf-search {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 7px;
+  padding: 0 12px;
+  width: 220px;
+  height: 38px;
+  background: #fff;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+.lf-search:focus-within {
+  border-color: #ff6b2b;
+}
+.lf-search input {
+  border: none !important;
+  outline: none;
+  width: 100%;
+  font-size: 13px;
+  background: transparent;
+  color: #374151;
+}
+.lf-search-icon {
+  margin-right: 8px;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+/* ===== SELECT ===== */
+.lf-select {
+  border: 1.5px solid #e5e7eb;
+  border-radius: 7px;
+  padding: 0 10px;
+  font-size: 13px;
+  background: #fff;
+  color: #374151;
+  height: 38px;
+  min-width: 140px;
+  outline: none;
+  transition: border-color 0.2s;
+  cursor: pointer;
+}
+.lf-select:focus {
+  border-color: #ff6b2b;
+}
+
+/* ===== O'NG GURUH ===== */
+.lf-right-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+/* ===== KENGAYTIRISH TUGMASI ===== */
+.lf-toggle-btn {
+  position: relative;
+  border: 1.5px solid #e5e7eb;
+  background: #fff;
+  color: #6b7280;
+  border-radius: 7px;
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  transition: all 0.2s;
+}
+.lf-toggle-btn:hover {
+  border-color: #ff6b2b;
+  color: #ff6b2b;
+}
+.lf-toggle-btn.active {
+  border-color: #ff6b2b;
+  background: #fff4f0;
+  color: #ff6b2b;
+}
+.lf-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ff6b2b;
+  color: #fff;
+  border-radius: 50%;
+  width: 17px;
+  height: 17px;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* ===== RESET TUGMA ===== */
+.lf-reset-btn {
+  border: 1.5px solid #e5e7eb;
+  background: #fff;
+  color: #9ca3af;
+  border-radius: 7px;
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  transition: all 0.2s;
+}
+.lf-reset-btn:hover {
+  border-color: #ff6b2b;
+  color: #ff6b2b;
+}
+
+/* =====  QATOR ===== */
+.lf-extra-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #f3f4f6;
+  animation: lf-slide-down 0.2s ease-out;
+}
+
+@keyframes lf-slide-down {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== SANALAR ===== */
+.lf-dates {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.lf-dates input[type="date"] {
+  border: 1.5px solid #e5e7eb;
+  border-radius: 7px;
+  padding: 0 10px;
+  font-size: 13px;
+  background: #fff;
+  color: #374151;
+  height: 38px;
+  width: 148px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.lf-dates input[type="date"]:focus {
+  border-color: #ff6b2b;
+}
+.lf-dates span {
+  color: #9ca3af;
+  font-weight: 600;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .lf-search { width: 100%; }
+  .lf-select { min-width: 0; flex: 1 1 140px; }
+  .lf-right-group { margin-left: 0; }
+  .lf-dates { flex-wrap: wrap; }
+  .lf-dates input[type="date"] { width: 130px; }
+}
+
+.tugma{
+  background-color: #ff6b2b;
+  color: aliceblue;
+}
+/* ===== RESPONSIV FILTR ===== */
+@media (max-width: 768px) {
+  .lf-main-row {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+  .lf-search {
+    width: 100% !important;
+    flex: unset !important;
+  }
+  .lf-select {
+    flex: 1 1 calc(50% - 4px) !important;
+    min-width: 120px !important;
+  }
+  .lf-extra-row {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+  .lf-dates {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .lf-select {
+    flex: 1 1 100% !important;
+  }
+}
